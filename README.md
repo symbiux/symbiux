@@ -8,17 +8,16 @@ HTML, CSS and vanilla JavaScript.
 ```
 index.html               page content and meta tags
 404.html                 "page not found" page
-privacy.html             privacy policy
-website-design-development.html
-                         Website design and development page
-mobile-app-development.html
-                         Mobile app development page
-ai-ads-video-social-media.html
-                         AI ads, video and social media page
-business-automation-mis-dashboards.html
-                         Business automation, MIS and dashboards page
-payroll-attendance-software-pune.html
-                         Attendance and payroll software page
+web-presence/                        Web Presence page
+operations-business-system/          Operations Business System page
+custom-software-ai/                  Custom Software and AI page
+website-design-development/          Website design and development page
+mobile-app-development/              Mobile app development page
+ai-ads-video-social-media/           AI ads, video and social media page
+business-automation-mis-dashboards/  Business automation, MIS and dashboards page
+payroll-attendance-software-pune/    Attendance and payroll software page
+privacy/                             privacy policy
+*.html (the other six)               forward the old .html addresses to the folders above
 assets/css/site.css      styles (minified)
 assets/js/site.js        behaviour, services and demo data (minified)
 assets/img/              logo, app icons, social share banner (og-image.png)

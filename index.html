@@ -28,7 +28,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=20270102">
+<link rel="stylesheet" href="assets/css/site.css?v=20270103">
 <script>(function(e){var t;try{t=localStorage.getItem("theme")}catch(a){}t!=="light"&&(t="dark"),e.setAttribute("data-theme",t),e.classList.add("js")})(document.documentElement);</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://symbiux.com/#website","name":"Symbiux","alternateName":"symbiux.com","url":"https://symbiux.com/","inLanguage":"en-IN","publisher":{"@id":"https://symbiux.com/#organization"}},{"@type":"Organization","@id":"https://symbiux.com/#organization","url":"https://symbiux.com/","name":"Symbiux","description":"Website design, mobile apps, AI ads and videos, and business automation for small businesses in India.","email":"connect@symbiux.com","telephone":"+91-92702-86339","areaServed":{"@type":"Country","name":"India"},"logo":"https://symbiux.com/assets/img/icon-512.png","sameAs":["https://www.instagram.com/symbiux/"]}]}</script>
 </head>
@@ -44,7 +44,7 @@
 
 <nav class="main-nav" aria-label="Main navigation">
 <a href="#home" class="nav-link">Home</a>
-<a href="#services" class="nav-link">Services</a>
+<div class="nav-group"><a href="#services" class="nav-link">Services</a><button class="nav-caret" type="button" aria-expanded="false" aria-controls="svc-menu" aria-label="Show service pages" data-nav-caret><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></button><div class="nav-drop" id="svc-menu"><a href="web-presence/">Web Presence</a><a href="operations-business-system/">Operations Business System</a><a href="custom-software-ai/">Custom Software and AI</a></div></div>
 <a href="#work" class="nav-link">Work</a>
 <a href="#process" class="nav-link">Process</a>
 <a href="#faq" class="nav-link">FAQ</a>
@@ -63,6 +63,9 @@
 <nav class="container" aria-label="Mobile navigation">
 <a href="#home">Home</a>
 <a href="#services">Services</a>
+<a class="sub" href="web-presence/">Web Presence</a>
+<a class="sub" href="operations-business-system/">Operations Business System</a>
+<a class="sub" href="custom-software-ai/">Custom Software and AI</a>
 <a href="#work">Work</a>
 <a href="#process">Process</a>
 <a href="#faq">FAQ</a>
@@ -108,11 +111,11 @@
 <h2 class="display h2 reveal">What we can <em>take off your plate.</em></h2>
 </div>
 <ul class="svc-list n5">
-<li class="svc-row reveal"><a href="website-design-development.html"><img class="ic3d svc-pic" src="assets/img/icon-web.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Website design and development</h3><p>A fast website that explains what you do and brings in enquiries or orders.</p><ul><li>Business websites</li><li>Landing pages</li><li>Online stores</li><li>Web apps</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></li>
-<li class="svc-row reveal"><a href="mobile-app-development.html"><img class="ic3d svc-pic" src="assets/img/icon-app.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Mobile app development</h3><p>From a first prototype to a working app, scoped to what you need now.</p><ul><li>App prototypes</li><li>App design</li><li>App builds</li><li>Backend and APIs</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></li>
-<li class="svc-row reveal"><a href="ai-ads-video-social-media.html"><img class="ic3d svc-pic" src="assets/img/icon-ads.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>AI ads, video and social media</h3><p>Ads, Reels, Shorts and posts, planned and made by one team.</p><ul><li>AI ads and videos</li><li>Reels and Shorts</li><li>Video editing</li><li>Social media management</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></li>
-<li class="svc-row reveal"><a href="business-automation-mis-dashboards.html"><img class="ic3d svc-pic" src="assets/img/icon-auto.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Business automation, MIS and dashboards</h3><p>Less copying between spreadsheets, and reports that prepare themselves.</p><ul><li>Workflow automation</li><li>MIS reports</li><li>Dashboards</li><li>Inventory and bookings</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></li>
-<li class="svc-row reveal"><a href="payroll-attendance-software-pune.html"><img class="ic3d svc-pic" src="assets/img/icon-pay.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Attendance and payroll software</h3><p>GPS punch-in, leave and payslips in one app for small firms.</p><ul><li>GPS attendance</li><li>Leave</li><li>Payroll</li><li>Payslips</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></li>
+<li class="svc-row has-more reveal"><a href="website-design-development/"><img class="ic3d svc-pic" src="assets/img/icon-web.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Website design and development</h3><p>A fast website that explains what you do and brings in enquiries or orders.</p><ul><li>Business websites</li><li>Landing pages</li><li>Online stores</li><li>Web apps</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><div class="svc-more"><a href="web-presence/" class="btn btn-ghost btn-sm" aria-label="Learn More: Website design and development">Learn More <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div></li>
+<li class="svc-row has-more reveal"><a href="mobile-app-development/"><img class="ic3d svc-pic" src="assets/img/icon-app.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Mobile app development</h3><p>From a first prototype to a working app, scoped to what you need now.</p><ul><li>App prototypes</li><li>App design</li><li>App builds</li><li>Backend and APIs</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><div class="svc-more"><a href="custom-software-ai/" class="btn btn-ghost btn-sm" aria-label="Learn More: Mobile app development">Learn More <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div></li>
+<li class="svc-row has-more reveal"><a href="ai-ads-video-social-media/"><img class="ic3d svc-pic" src="assets/img/icon-ads.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>AI ads, video and social media</h3><p>Ads, Reels, Shorts and posts, planned and made by one team.</p><ul><li>AI ads and videos</li><li>Reels and Shorts</li><li>Video editing</li><li>Social media management</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><div class="svc-more"><a href="web-presence/" class="btn btn-ghost btn-sm" aria-label="Learn More: AI ads, video and social media">Learn More <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div></li>
+<li class="svc-row has-more reveal"><a href="business-automation-mis-dashboards/"><img class="ic3d svc-pic" src="assets/img/icon-auto.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Business automation, MIS and dashboards</h3><p>Less copying between spreadsheets, and reports that prepare themselves.</p><ul><li>Workflow automation</li><li>MIS reports</li><li>Dashboards</li><li>Inventory and bookings</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><div class="svc-more"><a href="operations-business-system/" class="btn btn-ghost btn-sm" aria-label="Learn More: Business automation, MIS and dashboards">Learn More <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div></li>
+<li class="svc-row has-more reveal"><a href="payroll-attendance-software-pune/"><img class="ic3d svc-pic" src="assets/img/icon-pay.webp" width="360" height="360" alt="" loading=lazy decoding="async"><h3>Attendance and payroll software</h3><p>GPS punch-in, leave and payslips in one app for small firms.</p><ul><li>GPS attendance</li><li>Leave</li><li>Payroll</li><li>Payslips</li></ul><span class="go" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><div class="svc-more"><a href="operations-business-system/" class="btn btn-ghost btn-sm" aria-label="Learn More: Attendance and payroll software">Learn More <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></div></li>
 </ul>
 </div>
 </section>
@@ -245,7 +248,7 @@
 </div>
 <button type="submit" class="btn btn-dark">Send enquiry <svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></button>
 </div>
-<p class="form-note">This form opens WhatsApp or your email app. Nothing is stored on this website. <a href="privacy.html">Privacy policy</a></p>
+<p class="form-note">This form opens WhatsApp or your email app. Nothing is stored on this website. <a href="privacy/">Privacy policy</a></p>
 <p class="form-status" role="status" data-form-status></p>
 </form>
 </div>
@@ -266,12 +269,12 @@
 <div>
 <h3 class="footer-h">Navigate</h3>
 <ul class="footer-links">
-<li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="privacy/">Privacy policy</a></li>
 </ul>
 </div>
 <div>
 <h3 class="footer-h">Services</h3>
-<ul class="footer-links"><li><a href="website-design-development.html">Website design and development</a></li><li><a href="mobile-app-development.html">Mobile app development</a></li><li><a href="ai-ads-video-social-media.html">AI ads, video and social media</a></li><li><a href="business-automation-mis-dashboards.html">Business automation, MIS and dashboards</a></li><li><a href="payroll-attendance-software-pune.html">Attendance and payroll software</a></li></ul>
+<ul class="footer-links"><li><a href="website-design-development/">Website design and development</a></li><li><a href="mobile-app-development/">Mobile app development</a></li><li><a href="ai-ads-video-social-media/">AI ads, video and social media</a></li><li><a href="business-automation-mis-dashboards/">Business automation, MIS and dashboards</a></li><li><a href="payroll-attendance-software-pune/">Attendance and payroll software</a></li><li><a href="web-presence/">Web Presence</a></li><li><a href="operations-business-system/">Operations Business System</a></li><li><a href="custom-software-ai/">Custom Software and AI</a></li></ul>
 </div>
 <div>
 <h3 class="footer-h">Contact</h3>
@@ -292,7 +295,7 @@
 <svg viewBox="0 0 256 256" aria-hidden="true"><path d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></svg>
 </a>
 <button class="to-top" type="button" aria-label="Back to top" data-to-top><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M208.49,120.49a12,12,0,0,1-17,0L140,69V216a12,12,0,0,1-24,0V69L64.49,120.49a12,12,0,0,1-17-17l72-72a12,12,0,0,1,17,0l72,72A12,12,0,0,1,208.49,120.49Z"/></svg></button>
-<script src="assets/js/site.js?v=20270102" defer></script>
-<script src="assets/js/scene.js?v=20270102" defer></script>
+<script src="assets/js/site.js?v=20270103" defer></script>
+<script src="assets/js/scene.js?v=20270103" defer></script>
 </body>
 </html>
