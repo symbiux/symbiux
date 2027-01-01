@@ -1,6 +1,6 @@
 # Symbiux — website
 
-Single-page marketing site for Symbiux, served at https://symbiux.com with GitHub Pages.
+Marketing site for Symbiux, served at https://symbiux.com with GitHub Pages.
 HTML, CSS and vanilla JavaScript.
 
 ## Files
@@ -8,6 +8,17 @@ HTML, CSS and vanilla JavaScript.
 ```
 index.html               page content and meta tags
 404.html                 "page not found" page
+privacy.html             privacy policy
+website-design-development.html
+                         Website design and development page
+mobile-app-development.html
+                         Mobile app development page
+ai-ads-video-social-media.html
+                         AI ads, video and social media page
+business-automation-mis-dashboards.html
+                         Business automation, MIS and dashboards page
+payroll-attendance-software-pune.html
+                         Attendance and payroll software page
 assets/css/site.css      styles (minified)
 assets/js/site.js        behaviour, services and demo data (minified)
 assets/img/              logo, app icons, social share banner (og-image.png)
@@ -30,3 +41,7 @@ Every push to `main` deploys through `.github/workflows/jekyll-gh-pages.yml`.
 ## Contact form
 
 There is no backend: the form opens WhatsApp or the visitor's email app with the enquiry pre-filled.
+
+## Shared header and footer
+
+Every page carries its own copy of the header and footer: change a link in one, change it in all of them.
