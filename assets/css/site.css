@@ -13,6 +13,7 @@
 .svc-row.has-more{display:flex;flex-direction:column;gap:14px;margin-bottom:14px}
 .svc-row.has-more>a{flex:1 0 auto;height:auto}
 .svc-more .btn{width:100%}
+.svc-more .btn:hover:before{width:1800px;height:1800px}
 .svc-list.n1 .svc-row:first-child{grid-column:span 6}
 @media (max-width:640px){.svc-list.n1 .svc-row:first-child{grid-column:auto}}
 @media (min-width:901px){.svc-list.n1 .svc-row:first-child .svc-pic{margin-top:-124px}}
