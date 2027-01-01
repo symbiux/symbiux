@@ -43,4 +43,4 @@
 .svc-short.one .svc-row:first-child{grid-column:span 6}
 @media (min-width:901px){.svc-short .svc-row:first-child .svc-pic,.svc-short.n4 .svc-row:last-child .svc-pic{width:78px;max-width:none;margin:0;padding:9px;border-radius:18px}}
 @media (min-width:641px){.svc-short.posts .svc-row:last-child:nth-child(odd){grid-column:span 6}}
-@media (max-width:640px){.svc-short.one .svc-row:first-child{grid-column:auto}.answer{padding:20px}.tbl th,.tbl td{padding:10px 12px}.tbl caption{padding:14px 12px 8px}.tbl table{font-size:.88rem}}
+@media (max-width:640px){.svc-short.one .svc-row:first-child{grid-column:auto}.answer{padding:20px}.tbl th,.tbl td{padding:10px 12px}.tbl caption{padding:14px 12px 8px}.tbl table{font-size:.88rem}}@media (max-width:640px){.svc-short .svc-row:first-child>a,.svc-short.n4 .svc-row:last-child>a{grid-template-columns:64px 1fr;padding:16px 62px 16px 16px;column-gap:14px}}
