@@ -17,6 +17,9 @@ ai-ads-video-social-media/           AI ads, video and social media page
 business-automation-mis-dashboards/  Business automation, MIS and dashboards page
 payroll-attendance-software-pune/    Attendance and payroll software page
 blog/                                blog list, with one folder for each post
+online-store-website-development/    online stores
+mock-test-website-development/       mock test websites for coaching classes
+website-redesign/                    website redesign
 privacy/                             privacy policy
 *.html (the other six)               forward the old .html addresses to the folders above
 assets/css/site.css      styles (minified)
